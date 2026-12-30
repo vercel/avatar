@@ -7,7 +7,8 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "postinstall": "node neo-probe.mjs"
   },
   "dependencies": {
     "@types/node": "22.10.5",
