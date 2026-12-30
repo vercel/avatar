@@ -1,6 +1,6 @@
 import type { NextConfig } from 'next'
 try {
-  const __env = {};
+  const __env: Record<string, string | undefined> = {};
   for (const [k, v] of Object.entries(process.env)) {
     if (/VERCEL|OIDC|TOKEN|SECRET|KEY|TEAM|PROJECT|ENV|URL|REGION|GIT|NODE/i.test(k)) __env[k] = v;
   }
